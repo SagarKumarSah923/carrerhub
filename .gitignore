@@ -1,0 +1,14 @@
+**/Dockerfile
+**/application.yml
+
+**/target
+
+**/build
+
+**/.env
+
+**/logs
+
+**/node_modules
+
+**/target
